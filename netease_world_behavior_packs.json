@@ -1,0 +1,48 @@
+
+[
+	
+	{
+		"pack_id" : "fb46d7f8-7365-4334-adf8-f63050ff343e",
+		"version" : [ 0, 0, 29 ]
+	},
+	
+	{
+		"pack_id" : "79793fd3-9bba-4f1d-b4b4-ecb642c0769c",
+		"version" : [ 0, 0, 8 ]
+	},
+	
+	{
+		"pack_id" : "5feb0132-30ef-4fd9-9875-efccf158ddd9",
+		"version" : [ 3, 9, 0 ]
+	},
+	
+	{
+		"pack_id" : "12edafa8-9224-466c-b94b-52f9ebc86dbf",
+		"version" : [ 0, 0, 84 ]
+	},
+	
+	{
+		"pack_id" : "cf035584-1d07-40ba-9d2f-2c334984381a",
+		"version" : [ 0, 0, 24 ]
+	},
+	
+	{
+		"pack_id" : "2822b1c3-7943-47fa-a1c5-4b6a2d05bfc8",
+		"version" : [ 1, 0, 3 ]
+	},
+	
+	{
+		"pack_id" : "4b5e6641-6e28-4617-aa3c-8e8cf13bdfd0",
+		"version" : [ 1, 0, 0 ]
+	},
+	
+	{
+		"pack_id" : "043d2827-a2e5-4540-a2c1-140170155716",
+		"version" : [ 1, 0, 0 ]
+	},
+	
+	{
+		"pack_id" : "bc55c4e1-176c-4aa2-9b79-53ba5ec86962",
+		"version" : [ 0, 0, 29 ]
+	}
+]
